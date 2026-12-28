@@ -2,10 +2,9 @@ name: Update GitHub Stats
 
 on:
   schedule:
-    # Refresh every 6 hours.
-    - cron: "0 */6 * * *"
+    # Run once daily at 11:59 PM IST
+    - cron: "29 18 * * *"
   workflow_dispatch:
-
 # Deny everything by default.
 permissions: {}
 
