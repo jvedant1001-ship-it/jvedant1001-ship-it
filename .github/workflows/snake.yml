@@ -2,9 +2,8 @@ name: Generate Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "29 18 * * *"
   workflow_dispatch:
-
 # No permissions unless explicitly granted below.
 permissions: {}
 
