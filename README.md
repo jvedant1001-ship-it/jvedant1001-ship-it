@@ -1,37 +1,55 @@
-# Hi, I'm Vedant Joshi 👋
+<h1>
+  Hi, I'm Vedant Joshi 👋
+  <img src="https://media1.tenor.com/m/rplkGLZTG4IAAAAd/happy-new-year-2024-happy-new-years.gif"
+       width="80"
+       align="right"
+       alt="Happy New Year GIF" />
+</h1>
 
 <p align="center">
   <img src="profile/typing.gif" alt="Typing introduction" />
 </p>
 
-I'm an AI/ML Engineer focused on Python, data analysis, machine learning, and problem solving.
-I'm currently building my foundations through hands-on projects and consistent DSA practice, with the goal of developing practical AI/ML solutions.
-
+I'm an AI Engineer focused on building practical, intelligent applications using Python, applied AI, and data-driven technologies. My technical interests span backend development, cloud infrastructure, Linux systems, and system architecture, with a strong emphasis on problem-solving, scalable systems, and engineering real-world solutions.
 ---
 
 
 
-## 🧠 About Me
+<h1>
+  🧠 About Me
+  <img src="https://media1.tenor.com/m/9GyKXYfdqFgAAAAd/guts-berserk.gif"
+       width="88"
+       align="center"
+       alt="Guts Berserk GIF" />
+</h1>
 
-<img src="https://media1.tenor.com/m/edfhJ4r7MTkAAAAd/never-gonna-give-you-up.gif"
-     width="208"
+<img src="https://media1.tenor.com/m/09Tx2GlgBVoAAAAd/golden-boy-i-may-be-dumb.gif"
+     width="280"
      align="right"
-     alt="Never Gonna Give You Up GIF" />
-
+     alt="Golden Boy GIF" />
+     
 - 🤖 Passionate about **Artificial Intelligence & Machine Learning**
-- 🐍 Currently focusing on **Python Basics** and **Data Structures & Algorithms**
+- 🐍 Currently focusing on **Backend & System Arch** and **Data Structures & Algorithms**
 - 📊 Learning **Data Science and MLOps**
 - 🌍 Interested in contributing to **Open Source**
 - 🚀 Working towards building **real-world AI/ML projects**
 - 🧩 Hobbies: **Swimming, Chess, and Reading**
-- 💼 Goal: **Seeking opportunities to learn and contribute as an AI/ML intern**
+- 💼 Goal: **Seeking opportunities to learn and contribute as a human**
 
 <br clear="right" />
 
 ---
 
 
-# 🛠️ Tech Stack
+  <h1>
+  🛠️ Tech Stack
+  <img src="https://media1.tenor.com/m/edfhJ4r7MTkAAAAd/never-gonna-give-you-up.gif"
+       width="100"
+      height= "80"
+       align="center"
+       alt="Never Gonna Give You Up GIF" />
+</h1>
+
 
 <table>
 <tr>
@@ -104,7 +122,14 @@ Exploring cloud computing, monitoring and automation.
 
 
 
-# 🚀 Featured Projects
+<h1>
+  🚀 Featured Projects
+  <img src="https://media1.tenor.com/m/uPJ3PhwyfIgAAAAd/mahoraga-mahora-ga.gif"
+       width="100"
+    height = "100"
+       align="center"
+       alt="Mahoraga GIF" />
+</h1>
 
 <table width="100%">
 <tr>
@@ -119,7 +144,7 @@ Exploring cloud computing, monitoring and automation.
 <td width="60%" valign="middle">
 
 <img align="right" width="88"
-     src="https://media1.tenor.com/m/jvPLOMzQuKwAAAAd/tiktok-tiktok-meme.gif"
+     src="https://media1.tenor.com/m/D2H0hPltOdYAAAAd/golden-boy-fake-keyboard-programing-coding-paper-book.gif"
      alt="Peak meme" />
 
 ### 🐍 Python Projects
@@ -144,9 +169,13 @@ Practical Python applications including Expense Tracker and Library Management S
 
 ---
 
-<img align="right" width="88"
-     src="https://media.tenor.com/H_y8G9XS_eIAAAAj/benjammins-but-in-yellow.gif"
-     alt="Peak chart meme" />
+<img align="right" width="100" height="100"
+     src="https://i.programmerhumor.io/2025/04/08749c9e45286f055b3bd836c786d52444c8a02861d2aea0fd3f09ea6273a339.jpeg"
+     alt="DevOps Meme" />
+
+<img align="right" width="100"
+     src="https://images.openai.com/static-rsc-4/JrPczZtuAQH4ngMBFzid6HsDqvfKi7mD8-iXyxe-x9xFR4n0UlwQZy2xM6dzgMHBsAe32LhkNrz71v1_Fp6t4riSE43Wqf5AuzBO0Sbx1p0hTUYubPRFtLNruS9J6leFIXt60qejyf2zbrS3TtsXC71xPvyT4aYeUFS2EIUH_iw?purpose=inline"
+     alt="Pipeline Goes Brrr Meme" />
 
 ### ☁️ DevOps & Cloud Engineering
 Exploring DevOps practices, automation, infrastructure and deployment workflows through hands-on experiments.
@@ -176,8 +205,8 @@ Working with Python, FastAPI, REST APIs, databases, SQL, and backend architectur
      alt="Gem Finding Meme" />
 
 
-### 🤖 Machine Learning
-Experiments and practical projects exploring machine learning concepts.
+### 🤖 Artificial Intelligence & Machine Learning
+Experiments and practical projects exploring ai/ml learning concepts.
 
 🔗 [Explore Repository](https://github.com/jvedant1001-ship-it/Machine-Learning-Lab)
 
@@ -185,9 +214,11 @@ Experiments and practical projects exploring machine learning concepts.
 
 ---
 
-<img align="right" width="88"
-     src="https://media1.tenor.com/m/m5d96XUUBPIAAAAd/gohan-its-so-peak.gif"
-     alt="Gohan It's So Peak Meme" />
+ <img src="https://media1.tenor.com/m/Jb9C9aWIOVwAAAAC/golden-boy-study.gif"
+     width="180"
+   height = "100"
+     align="right"
+     alt="Golden Boy Studying GIF" />
 
 ### 🧩 LeetCode | DSA Journey
 Strengthening problem-solving skills through Data Structures and Algorithms, one problem at a time.
@@ -268,8 +299,14 @@ Strengthening problem-solving skills through Data Structures and Algorithms, one
 
 ---
 
-# 🎯 Goals
-
+<h1>
+  🎯 Goals
+  <img src="https://media1.tenor.com/m/leclU6ZiEkcAAAAd/spider-man-comics.gif"
+       width="80"
+    height = "80"
+       align="left"
+       alt="Spider-Man GIF" />
+</h1>
 <table width="100%">
 <tr>
 <td width="65%" valign="top">
@@ -305,9 +342,20 @@ Strengthening problem-solving skills through Data Structures and Algorithms, one
 
 ---
 
+<h1>
+  🤝 Connect With Me
+  <img src="https://media1.tenor.com/m/9GyKXYfdqFgAAAAd/guts-berserk.gif"
+       width="88"
+       align="center"
+       alt="Guts Berserk GIF" />
+</h1>
 
+<p align="right">
+  <img src="https://media1.tenor.com/m/9GyKXYfdqFgAAAAd/guts-berserk.gif"
+       width="88"
+       alt="Guts Berserk GIF">
+</p>
 
-🤝 Connect With Me
 <p align="center"> <a href="mailto:for.work.1871@gmail.com"> <img src="https://cdn.simpleicons.org/gmail" alt="Email" width="40" height="40"> </a> &nbsp;&nbsp;&nbsp; <a href="https://github.com/jvedant1001-ship-it"> <img src="https://cdn.simpleicons.org/github" alt="GitHub" width="40" height="40"> </a> &nbsp;&nbsp;&nbsp; <a href="https://www.chess.com/member/chess_is_hard_001"> <img src="https://cdn.simpleicons.org/chessdotcom" alt="Chess.com" width="40" height="40"> </a> &nbsp;&nbsp;&nbsp; <a href="https://leetcode.com/u/vedant_joshi_01/"> <img src="https://cdn.simpleicons.org/leetcode" alt="LeetCode" width="40" height="40"> </a> &nbsp;&nbsp;&nbsp; <a href="https://www.hackerrank.com/profile/For_work_1871"> <img src="https://cdn.simpleicons.org/hackerrank" alt="HackerRank" width="40" height="40"> </a> &nbsp;&nbsp;&nbsp; </p>
 
 ---
